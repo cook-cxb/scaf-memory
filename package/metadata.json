@@ -1,0 +1,14 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [{ "Name": "cook-cxb", "Email": "letmecookfornow@gmail.com" }],
+        "Category": "System Information",
+        "Description": "Sci-fi memory monitor with a holographic brain",
+        "Icon": "memory",
+        "Id": "io.github.cook-cxb.scafmemory",
+        "License": "GPL-2.0-or-later",
+        "Name": "S.C.A.F. Memory Readout",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
